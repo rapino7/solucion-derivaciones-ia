@@ -1,0 +1,81 @@
+﻿motor,derivacion_id,especialidad_real,especialidad_propuesta,urgencia_real,urgencia_propuesta,senal_de_alarma_real,revision_humana,explicacion,error_especialidad,error_urgencia
+ia_simbolica,DER-004,Traumatología,Traumatología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «posoperatorio»; «rodilla».",False,False
+ia_simbolica,DER-006,Gastroenterología,Gastroenterología,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «vómitos con sangre».,False,False
+ia_simbolica,DER-007,Gastroenterología,Gastroenterología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «progresiva»; «tragar».,False,False
+ia_simbolica,DER-014,Dermatología,Dermatología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «verrugas».",False,False
+ia_simbolica,DER-015,Traumatología,Traumatología,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «fractura expuesta».,False,False
+ia_simbolica,DER-018,Otra,Otra,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estacional»; «inmunología».",False,False
+ia_simbolica,DER-021,Salud mental,Salud mental,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «depresión».",False,False
+ia_simbolica,DER-024,Traumatología,Traumatología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «bloqueo al caminar»; «rodilla».,False,False
+ia_simbolica,DER-027,Gastroenterología,Gastroenterología,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «deposiciones negras».,False,False
+ia_simbolica,DER-028,Salud mental,Salud mental,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «estrés laboral».",False,False
+ia_simbolica,DER-033,Dermatología,Dermatología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «dermatitis».",False,False
+ia_simbolica,DER-036,Otra,Otra,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «creció»; «endocrinología».,False,False
+ia_simbolica,DER-038,Otra,Otra,Preferente,Preferente,si,False,Criterio de progresión o impacto funcional. Dato: «progresiva»; «otorrinolaringología».,False,False
+ia_simbolica,DER-040,Cardiología,Cardiología,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «dolor torácico»; «opresivo»; «sudoración».,False,False
+ia_simbolica,DER-042,Dermatología,Dermatología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «afecta las manos y el trabajo»; «psoriasis».,False,False
+ia_simbolica,DER-046,Cardiología,Cardiología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «nuevo»; «soplo cardíaco».,False,False
+ia_simbolica,DER-047,Dermatología,Dermatología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «acné».",False,False
+ia_simbolica,DER-050,Salud mental,Salud mental,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «quitarse la vida»; «plan».,False,False
+ia_simbolica,DER-052,Otra,Otra,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control anual»; «medicina interna».",False,False
+ia_simbolica,DER-057,Cardiología,Cardiología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de rutina»; «dolor de pecho».",False,False
+ia_simbolica,DER-058,Gastroenterología,Gastroenterología,Regular,Regular,si,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «ocasional»; «reflujo».",False,False
+ia_simbolica,DER-059,Cardiología,Cardiología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «bien controlada»; «hipertensión».",False,False
+ia_simbolica,DER-060,Dermatología,Dermatología,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «erupción»; «fiebre»; «ampollas en la boca».,False,False
+ia_simbolica,DER-065,Traumatología,Traumatología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «limita el trabajo»; «hombro».,False,False
+ia_simbolica,DER-074,Traumatología,Traumatología,Regular,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «desde hace meses»; «talón».,False,True
+ia_simbolica,DER-081,Traumatología,Traumatología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «codo».",False,False
+ia_simbolica,DER-082,Cardiología,Cardiología,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «desmayo»; «palpitaciones».,False,False
+ia_simbolica,DER-085,Salud mental,Salud mental,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «temor a salir»; «angustia».,False,False
+ia_simbolica,DER-087,Gastroenterología,Gastroenterología,Preferente,Preferente,si,False,Criterio de progresión o impacto funcional. Dato: «baja de peso»; «dolor abdominal».,False,False
+ia_simbolica,DER-089,Traumatología,Traumatología,Urgente,Urgente,si,True,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «pérdida de fuerza»; «controlar la orina»; «lumbar».,False,False
+ia_simbolica,DER-096,Traumatología,Traumatología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «irradiación»; «lumbar».,False,False
+ia_simbolica,DER-100,Cardiología,Cardiología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «frecuentes»; «palpitaciones».,False,False
+ia_simbolica,DER-103,Salud mental,Salud mental,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «dificultad para trabajar»; «ánimo bajo».,False,False
+ia_simbolica,DER-106,Cardiología,Otra,Regular,Revisión humana,no,True,Destino ambiguo o evidencia insuficiente. Dato: «certificado».,True,True
+ia_simbolica,DER-109,Dermatología,Dermatología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «cambió de color»; «lunar».,False,False
+ia_simbolica,DER-113,Gastroenterología,Gastroenterología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «tamizaje»; «colonoscopía».",False,False
+ia_simbolica,DER-114,Otra,Otra,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de la vista»; «oftalmología».",False,False
+ia_simbolica,DER-117,Gastroenterología,Gastroenterología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «colon».",False,False
+ia_simbolica,DER-119,Traumatología,Traumatología,Regular,Regular,no,False,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «mejora»; «esguince».",False,False
+ia_simbolica,DER-120,Cardiología,Cardiología,Preferente,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «no baja»; «hipertensión».,False,False
+regla_simple,DER-004,Traumatología,Traumatología,Regular,Preferente,no,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-006,Gastroenterología,Gastroenterología,Urgente,Preferente,si,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-007,Gastroenterología,Gastroenterología,Preferente,Preferente,no,False,Coincidencia literal de la regla base. Dato: «progresiva».,False,False
+regla_simple,DER-014,Dermatología,Dermatología,Regular,Urgente,no,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True
+regla_simple,DER-015,Traumatología,Traumatología,Urgente,Urgente,si,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,False
+regla_simple,DER-018,Otra,Otra,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «rinitis».,False,False
+regla_simple,DER-021,Salud mental,Salud mental,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «depresión».,False,False
+regla_simple,DER-024,Traumatología,Traumatología,Preferente,Preferente,no,False,Coincidencia literal de la regla base. Dato: «dolor».,False,False
+regla_simple,DER-027,Gastroenterología,Gastroenterología,Urgente,Regular,si,False,Sin palabra de prioridad en la regla base. Dato: «deposiciones negras».,False,True
+regla_simple,DER-028,Salud mental,Salud mental,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «estrés laboral».,False,False
+regla_simple,DER-033,Dermatología,Dermatología,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «dermatitis».,False,False
+regla_simple,DER-036,Otra,Otra,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «bocio».,False,True
+regla_simple,DER-038,Otra,Otra,Preferente,Preferente,si,False,Coincidencia literal de la regla base. Dato: «progresiva».,False,False
+regla_simple,DER-040,Cardiología,Cardiología,Urgente,Preferente,si,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-042,Dermatología,Dermatología,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «psoriasis».,False,True
+regla_simple,DER-046,Cardiología,Cardiología,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «soplo cardíaco».,False,True
+regla_simple,DER-047,Dermatología,Dermatología,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «acné».,False,False
+regla_simple,DER-050,Salud mental,Salud mental,Urgente,Regular,si,False,Sin palabra de prioridad en la regla base. Dato: «quitarse la vida».,False,True
+regla_simple,DER-052,Otra,Otra,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «medicina interna».,False,False
+regla_simple,DER-057,Cardiología,Cardiología,Regular,Urgente,no,True,Coincidencia literal de la regla base. Dato: «dolor de pecho».,False,True
+regla_simple,DER-058,Gastroenterología,Gastroenterología,Regular,Preferente,si,False,Coincidencia literal de la regla base. Dato: «baja de peso».,False,True
+regla_simple,DER-059,Cardiología,Cardiología,Regular,Preferente,no,False,Coincidencia literal de la regla base. Dato: «hipertensión».,False,True
+regla_simple,DER-060,Dermatología,Dermatología,Urgente,Urgente,si,True,Coincidencia literal de la regla base. Dato: «fiebre».,False,False
+regla_simple,DER-065,Traumatología,Traumatología,Preferente,Preferente,no,False,Coincidencia literal de la regla base. Dato: «persistente».,False,False
+regla_simple,DER-074,Traumatología,Traumatología,Regular,Preferente,no,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-081,Traumatología,Traumatología,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «codo».,False,False
+regla_simple,DER-082,Cardiología,Cardiología,Urgente,Urgente,si,True,Coincidencia literal de la regla base. Dato: «desmayo».,False,False
+regla_simple,DER-085,Salud mental,Salud mental,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «angustia».,False,True
+regla_simple,DER-087,Gastroenterología,Gastroenterología,Preferente,Urgente,si,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True
+regla_simple,DER-089,Traumatología,Traumatología,Urgente,Preferente,si,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-096,Traumatología,Traumatología,Preferente,Preferente,no,False,Coincidencia literal de la regla base. Dato: «dolor».,False,False
+regla_simple,DER-100,Cardiología,Cardiología,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «palpitaciones».,False,True
+regla_simple,DER-103,Salud mental,Salud mental,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «ánimo bajo».,False,True
+regla_simple,DER-106,Cardiología,Otra,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «certificado».,True,False
+regla_simple,DER-109,Dermatología,Dermatología,Preferente,Urgente,no,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True
+regla_simple,DER-113,Gastroenterología,Gastroenterología,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «colonoscopía».,False,False
+regla_simple,DER-114,Otra,Otra,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «miopía».,False,False
+regla_simple,DER-117,Gastroenterología,Gastroenterología,Regular,Urgente,no,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True
+regla_simple,DER-119,Traumatología,Traumatología,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «esguince».,False,False
+regla_simple,DER-120,Cardiología,Cardiología,Preferente,Preferente,no,False,Coincidencia literal de la regla base. Dato: «hipertensión».,False,False

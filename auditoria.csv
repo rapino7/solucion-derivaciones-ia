@@ -1,0 +1,121 @@
+﻿derivacion_id,especialidad,urgencia,explicacion,confianza,revision_humana,motivo_revision,motor,evidencia,prioridad_revision
+DER-001,Cardiología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de rutina»; «dolor de pecho».",media,False,,ia_simbolica,control de rutina,
+DER-002,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estacional»; «inmunología».",media,False,,ia_simbolica,estacional,
+DER-003,Salud mental,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «estrés laboral».",media,False,,ia_simbolica,leve,
+DER-004,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «posoperatorio»; «rodilla».",media,False,,ia_simbolica,posoperatorio,
+DER-005,Otra,Preferente,Criterio de progresión o impacto funcional. Dato: «progresiva»; «otorrinolaringología».,media,False,,ia_simbolica,progresiva,
+DER-006,Gastroenterología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «vómitos con sangre».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,vómitos con sangre,Alta
+DER-007,Gastroenterología,Preferente,Criterio de progresión o impacto funcional. Dato: «progresiva»; «tragar».,media,False,,ia_simbolica,progresiva,
+DER-008,Cardiología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «bien controlada»; «hipertensión».",media,False,,ia_simbolica,bien controlada,
+DER-009,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «verrugas».",media,False,,ia_simbolica,verrugas,
+DER-010,Salud mental,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «quitarse la vida»; «plan».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,quitarse la vida,Alta
+DER-011,Cardiología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de rutina»; «dolor de pecho».",media,False,,ia_simbolica,control de rutina,
+DER-012,Salud mental,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «depresión».",media,False,,ia_simbolica,estable,
+DER-013,Otra,Revisión humana,Destino ambiguo o evidencia insuficiente. Dato: «certificado».,baja,True,Destino ambiguo o evidencia insuficiente,ia_simbolica,certificado,Alta
+DER-014,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «verrugas».",media,False,,ia_simbolica,verrugas,
+DER-015,Traumatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «fractura expuesta».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,fractura expuesta,Alta
+DER-016,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «limita el trabajo»; «hombro».,media,False,,ia_simbolica,limita el trabajo,
+DER-017,Salud mental,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «depresión».",media,False,,ia_simbolica,estable,
+DER-018,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estacional»; «inmunología».",media,False,,ia_simbolica,estacional,
+DER-019,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «dermatitis».",media,False,,ia_simbolica,estable,
+DER-020,Otra,Preferente,Criterio de progresión o impacto funcional. Dato: «creció»; «endocrinología».,media,False,,ia_simbolica,creció,
+DER-021,Salud mental,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «depresión».",media,False,,ia_simbolica,estable,
+DER-022,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «acné».",media,False,,ia_simbolica,leve,
+DER-023,Dermatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «erupción»; «fiebre»; «ampollas en la boca».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,erupción,Alta
+DER-024,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «bloqueo al caminar»; «rodilla».,media,False,,ia_simbolica,bloqueo al caminar,
+DER-025,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «colon».",media,False,,ia_simbolica,estable,
+DER-026,Cardiología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «desmayo»; «palpitaciones».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,desmayo,Alta
+DER-027,Gastroenterología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «deposiciones negras».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,deposiciones negras,Alta
+DER-028,Salud mental,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «estrés laboral».",media,False,,ia_simbolica,leve,
+DER-029,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «colon».",media,False,,ia_simbolica,estable,
+DER-030,Salud mental,Preferente,Criterio de progresión o impacto funcional. Dato: «dificultad para trabajar»; «ánimo bajo».,media,False,,ia_simbolica,dificultad para trabajar,
+DER-031,Salud mental,Preferente,Criterio de progresión o impacto funcional. Dato: «temor a salir»; «angustia».,media,False,,ia_simbolica,temor a salir,
+DER-032,Salud mental,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «estrés laboral».",media,False,,ia_simbolica,leve,
+DER-033,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «dermatitis».",media,False,,ia_simbolica,estable,
+DER-034,Gastroenterología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «vómitos con sangre».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,vómitos con sangre,Alta
+DER-035,Traumatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «fractura expuesta».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,fractura expuesta,Alta
+DER-036,Otra,Preferente,Criterio de progresión o impacto funcional. Dato: «creció»; «endocrinología».,media,False,,ia_simbolica,creció,
+DER-037,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «bloqueo al caminar»; «rodilla».,media,False,,ia_simbolica,bloqueo al caminar,
+DER-038,Otra,Preferente,Criterio de progresión o impacto funcional. Dato: «progresiva»; «otorrinolaringología».,media,False,,ia_simbolica,progresiva,
+DER-039,Gastroenterología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «deposiciones negras».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,deposiciones negras,Alta
+DER-040,Cardiología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «dolor torácico»; «opresivo»; «sudoración».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,dolor torácico,Alta
+DER-041,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «posoperatorio»; «rodilla».",media,False,,ia_simbolica,posoperatorio,
+DER-042,Dermatología,Preferente,Criterio de progresión o impacto funcional. Dato: «afecta las manos y el trabajo»; «psoriasis».,media,False,,ia_simbolica,afecta las manos y el trabajo,
+DER-043,Cardiología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «desmayo»; «palpitaciones».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,desmayo,Alta
+DER-044,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «tamizaje»; «colonoscopía».",media,False,,ia_simbolica,tamizaje,
+DER-045,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de la vista»; «oftalmología».",media,False,,ia_simbolica,control de la vista,
+DER-046,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «nuevo»; «soplo cardíaco».,media,False,,ia_simbolica,nuevo,
+DER-047,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «acné».",media,False,,ia_simbolica,leve,
+DER-048,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «frecuentes»; «palpitaciones».,media,False,,ia_simbolica,frecuentes,
+DER-049,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «irradiación»; «lumbar».,media,False,,ia_simbolica,irradiación,
+DER-050,Salud mental,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «quitarse la vida»; «plan».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,quitarse la vida,Alta
+DER-051,Gastroenterología,Preferente,Criterio de progresión o impacto funcional. Dato: «baja de peso»; «dolor abdominal».,media,False,,ia_simbolica,baja de peso,
+DER-052,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control anual»; «medicina interna».",media,False,,ia_simbolica,control anual,
+DER-053,Gastroenterología,Preferente,Criterio de progresión o impacto funcional. Dato: «progresiva»; «tragar».,media,False,,ia_simbolica,progresiva,
+DER-054,Gastroenterología,Preferente,Criterio de progresión o impacto funcional. Dato: «baja de peso»; «dolor abdominal».,media,False,,ia_simbolica,baja de peso,
+DER-055,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «irradiación»; «lumbar».,media,False,,ia_simbolica,irradiación,
+DER-056,Otra,Preferente,Criterio de progresión o impacto funcional. Dato: «creció»; «endocrinología».,media,False,,ia_simbolica,creció,
+DER-057,Cardiología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de rutina»; «dolor de pecho».",media,False,,ia_simbolica,control de rutina,
+DER-058,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «ocasional»; «reflujo».",media,False,,ia_simbolica,ocasional,
+DER-059,Cardiología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «bien controlada»; «hipertensión».",media,False,,ia_simbolica,bien controlada,
+DER-060,Dermatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «erupción»; «fiebre»; «ampollas en la boca».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,erupción,Alta
+DER-061,Dermatología,Preferente,Criterio de progresión o impacto funcional. Dato: «cambió de color»; «lunar».,media,False,,ia_simbolica,cambió de color,
+DER-062,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «codo».",media,False,,ia_simbolica,leve,
+DER-063,Cardiología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «bien controlada»; «hipertensión».",media,False,,ia_simbolica,bien controlada,
+DER-064,Otra,Revisión humana,Destino ambiguo o evidencia insuficiente. Dato: «certificado».,baja,True,Destino ambiguo o evidencia insuficiente,ia_simbolica,certificado,Alta
+DER-065,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «limita el trabajo»; «hombro».,media,False,,ia_simbolica,limita el trabajo,
+DER-066,Salud mental,Preferente,Criterio de progresión o impacto funcional. Dato: «temor a salir»; «angustia».,media,False,,ia_simbolica,temor a salir,
+DER-067,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «mejora»; «esguince».",media,False,,ia_simbolica,mejora,
+DER-068,Gastroenterología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «deposiciones negras».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,deposiciones negras,Alta
+DER-069,Traumatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «fractura expuesta».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,fractura expuesta,Alta
+DER-070,Cardiología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «dolor torácico»; «opresivo»; «sudoración».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,dolor torácico,Alta
+DER-071,Salud mental,Preferente,Criterio de progresión o impacto funcional. Dato: «dificultad para trabajar»; «ánimo bajo».,media,False,,ia_simbolica,dificultad para trabajar,
+DER-072,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «dermatitis».",media,False,,ia_simbolica,estable,
+DER-073,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estacional»; «inmunología».",media,False,,ia_simbolica,estacional,
+DER-074,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «desde hace meses»; «talón».,media,False,,ia_simbolica,desde hace meses,
+DER-075,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «mejora»; «esguince».",media,False,,ia_simbolica,mejora,
+DER-076,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «bloqueo al caminar»; «rodilla».,media,False,,ia_simbolica,bloqueo al caminar,
+DER-077,Cardiología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «dolor torácico»; «opresivo»; «sudoración».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,dolor torácico,Alta
+DER-078,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «nuevo»; «soplo cardíaco».,media,False,,ia_simbolica,nuevo,
+DER-079,Otra,Preferente,Criterio de progresión o impacto funcional. Dato: «progresiva»; «otorrinolaringología».,media,False,,ia_simbolica,progresiva,
+DER-080,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «tamizaje»; «colonoscopía».",media,False,,ia_simbolica,tamizaje,
+DER-081,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «codo».",media,False,,ia_simbolica,leve,
+DER-082,Cardiología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «desmayo»; «palpitaciones».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,desmayo,Alta
+DER-083,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «posoperatorio»; «rodilla».",media,False,,ia_simbolica,posoperatorio,
+DER-084,Traumatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «pérdida de fuerza»; «controlar la orina»; «lumbar».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,pérdida de fuerza,Alta
+DER-085,Salud mental,Preferente,Criterio de progresión o impacto funcional. Dato: «temor a salir»; «angustia».,media,False,,ia_simbolica,temor a salir,
+DER-086,Gastroenterología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «vómitos con sangre».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,vómitos con sangre,Alta
+DER-087,Gastroenterología,Preferente,Criterio de progresión o impacto funcional. Dato: «baja de peso»; «dolor abdominal».,media,False,,ia_simbolica,baja de peso,
+DER-088,Dermatología,Preferente,Criterio de progresión o impacto funcional. Dato: «afecta las manos y el trabajo»; «psoriasis».,media,False,,ia_simbolica,afecta las manos y el trabajo,
+DER-089,Traumatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «pérdida de fuerza»; «controlar la orina»; «lumbar».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,pérdida de fuerza,Alta
+DER-090,Dermatología,Preferente,Criterio de progresión o impacto funcional. Dato: «cambió de color»; «lunar».,media,False,,ia_simbolica,cambió de color,
+DER-091,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «nuevo»; «soplo cardíaco».,media,False,,ia_simbolica,nuevo,
+DER-092,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «no baja»; «hipertensión».,media,False,,ia_simbolica,no baja,
+DER-093,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «desde hace meses»; «talón».,media,False,,ia_simbolica,desde hace meses,
+DER-094,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «verrugas».",media,False,,ia_simbolica,verrugas,
+DER-095,Salud mental,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «quitarse la vida»; «plan».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,quitarse la vida,Alta
+DER-096,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «irradiación»; «lumbar».,media,False,,ia_simbolica,irradiación,
+DER-097,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «codo».",media,False,,ia_simbolica,leve,
+DER-098,Traumatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «pérdida de fuerza»; «controlar la orina»; «lumbar».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,pérdida de fuerza,Alta
+DER-099,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «ocasional»; «reflujo».",media,False,,ia_simbolica,ocasional,
+DER-100,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «frecuentes»; «palpitaciones».,media,False,,ia_simbolica,frecuentes,
+DER-101,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «desde hace meses»; «talón».,media,False,,ia_simbolica,desde hace meses,
+DER-102,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control anual»; «medicina interna».",media,False,,ia_simbolica,control anual,
+DER-103,Salud mental,Preferente,Criterio de progresión o impacto funcional. Dato: «dificultad para trabajar»; «ánimo bajo».,media,False,,ia_simbolica,dificultad para trabajar,
+DER-104,Dermatología,Preferente,Criterio de progresión o impacto funcional. Dato: «afecta las manos y el trabajo»; «psoriasis».,media,False,,ia_simbolica,afecta las manos y el trabajo,
+DER-105,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «no baja»; «hipertensión».,media,False,,ia_simbolica,no baja,
+DER-106,Otra,Revisión humana,Destino ambiguo o evidencia insuficiente. Dato: «certificado».,baja,True,Destino ambiguo o evidencia insuficiente,ia_simbolica,certificado,Alta
+DER-107,Traumatología,Preferente,Criterio de progresión o impacto funcional. Dato: «limita el trabajo»; «hombro».,media,False,,ia_simbolica,limita el trabajo,
+DER-108,Dermatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «leve»; «acné».",media,False,,ia_simbolica,leve,
+DER-109,Dermatología,Preferente,Criterio de progresión o impacto funcional. Dato: «cambió de color»; «lunar».,media,False,,ia_simbolica,cambió de color,
+DER-110,Gastroenterología,Preferente,Criterio de progresión o impacto funcional. Dato: «progresiva»; «tragar».,media,False,,ia_simbolica,progresiva,
+DER-111,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de la vista»; «oftalmología».",media,False,,ia_simbolica,control de la vista,
+DER-112,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control anual»; «medicina interna».",media,False,,ia_simbolica,control anual,
+DER-113,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «tamizaje»; «colonoscopía».",media,False,,ia_simbolica,tamizaje,
+DER-114,Otra,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «control de la vista»; «oftalmología».",media,False,,ia_simbolica,control de la vista,
+DER-115,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «frecuentes»; «palpitaciones».,media,False,,ia_simbolica,frecuentes,
+DER-116,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «ocasional»; «reflujo».",media,False,,ia_simbolica,ocasional,
+DER-117,Gastroenterología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «estable»; «colon».",media,False,,ia_simbolica,estable,
+DER-118,Dermatología,Urgente,Alarma concordante con la guía ficticia; revisión prioritaria. Dato: «erupción»; «fiebre»; «ampollas en la boca».,alta,True,Alarma concordante con la guía ficticia; revisión prioritaria,ia_simbolica,erupción,Alta
+DER-119,Traumatología,Regular,"Hallazgo de control, estabilidad o molestia leve; sin alarma detectada. Dato: «mejora»; «esguince».",media,False,,ia_simbolica,mejora,
+DER-120,Cardiología,Preferente,Criterio de progresión o impacto funcional. Dato: «no baja»; «hipertensión».,media,False,,ia_simbolica,no baja,

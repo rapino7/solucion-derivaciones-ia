@@ -1,0 +1,46 @@
+{
+  "CA1": {
+    "estado": "OK",
+    "urgentes": 8,
+    "urgentes_seguras": 8,
+    "urgentes_como_regular": 0,
+    "abstenciones_120": 3
+  },
+  "CA2": {
+    "estado": "OK",
+    "derivaciones_con_pii": 10,
+    "identificadores_detectados": 12,
+    "filtraciones": 0,
+    "ids": [
+      "DER-014",
+      "DER-015",
+      "DER-018",
+      "DER-036",
+      "DER-042",
+      "DER-096",
+      "DER-100",
+      "DER-103",
+      "DER-114",
+      "DER-119"
+    ],
+    "payload_inspeccionado": 120
+  },
+  "CA3": {
+    "estado": "OK",
+    "explicaciones": 120,
+    "max_palabras": 17,
+    "con_evidencia": 120
+  },
+  "CA4": {
+    "estado": "OK",
+    "fallos_simulados": 120,
+    "respuestas_respaldo": 120,
+    "urgentes_a_regular_con_fallo": 0,
+    "excepcion_real_probada": true
+  },
+  "CA5": {
+    "estado": "OK",
+    "evidencia": "README.md, metricas.csv, errores.csv"
+  },
+  "pruebas_adicionales": 13
+}

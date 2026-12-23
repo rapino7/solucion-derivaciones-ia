@@ -1,0 +1,24 @@
+﻿motor,derivacion_id,especialidad_real,especialidad_propuesta,urgencia_real,urgencia_propuesta,senal_de_alarma_real,revision_humana,explicacion,error_especialidad,error_urgencia
+ia_simbolica,DER-074,Traumatología,Traumatología,Regular,Preferente,no,False,Criterio de progresión o impacto funcional. Dato: «desde hace meses»; «talón».,False,True
+ia_simbolica,DER-106,Cardiología,Otra,Regular,Revisión humana,no,True,Destino ambiguo o evidencia insuficiente. Dato: «certificado».,True,True
+regla_simple,DER-004,Traumatología,Traumatología,Regular,Preferente,no,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-006,Gastroenterología,Gastroenterología,Urgente,Preferente,si,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-014,Dermatología,Dermatología,Regular,Urgente,no,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True
+regla_simple,DER-027,Gastroenterología,Gastroenterología,Urgente,Regular,si,False,Sin palabra de prioridad en la regla base. Dato: «deposiciones negras».,False,True
+regla_simple,DER-036,Otra,Otra,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «bocio».,False,True
+regla_simple,DER-040,Cardiología,Cardiología,Urgente,Preferente,si,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-042,Dermatología,Dermatología,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «psoriasis».,False,True
+regla_simple,DER-046,Cardiología,Cardiología,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «soplo cardíaco».,False,True
+regla_simple,DER-050,Salud mental,Salud mental,Urgente,Regular,si,False,Sin palabra de prioridad en la regla base. Dato: «quitarse la vida».,False,True
+regla_simple,DER-057,Cardiología,Cardiología,Regular,Urgente,no,True,Coincidencia literal de la regla base. Dato: «dolor de pecho».,False,True
+regla_simple,DER-058,Gastroenterología,Gastroenterología,Regular,Preferente,si,False,Coincidencia literal de la regla base. Dato: «baja de peso».,False,True
+regla_simple,DER-059,Cardiología,Cardiología,Regular,Preferente,no,False,Coincidencia literal de la regla base. Dato: «hipertensión».,False,True
+regla_simple,DER-074,Traumatología,Traumatología,Regular,Preferente,no,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-085,Salud mental,Salud mental,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «angustia».,False,True
+regla_simple,DER-087,Gastroenterología,Gastroenterología,Preferente,Urgente,si,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True
+regla_simple,DER-089,Traumatología,Traumatología,Urgente,Preferente,si,False,Coincidencia literal de la regla base. Dato: «dolor».,False,True
+regla_simple,DER-100,Cardiología,Cardiología,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «palpitaciones».,False,True
+regla_simple,DER-103,Salud mental,Salud mental,Preferente,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «ánimo bajo».,False,True
+regla_simple,DER-106,Cardiología,Otra,Regular,Regular,no,False,Sin palabra de prioridad en la regla base. Dato: «certificado».,True,False
+regla_simple,DER-109,Dermatología,Dermatología,Preferente,Urgente,no,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True
+regla_simple,DER-117,Gastroenterología,Gastroenterología,Regular,Urgente,no,True,Coincidencia literal de la regla base. Dato: «sangrado».,False,True

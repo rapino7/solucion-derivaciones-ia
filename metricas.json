@@ -1,0 +1,40 @@
+[
+  {
+    "motor": "ia_simbolica",
+    "n": 40,
+    "urgentes_reales": 8,
+    "urgentes_detectadas": 8,
+    "urgentes_a_revision": 0,
+    "urgentes_a_preferente": 0,
+    "urgentes_a_regular": 0,
+    "sensibilidad_segura": 1.0,
+    "sensibilidad_urgente_estricta": 1.0,
+    "exactitud_urgencia": 0.95,
+    "exactitud_especialidad": 0.975,
+    "exactitud_conjunta": 0.95,
+    "abstenciones": 1,
+    "cobertura_urgencia": 0.975,
+    "exactitud_urgencia_sin_abstenciones": 0.974359,
+    "tasa_revision_operativa": 0.225,
+    "falsas_alarmas_urgentes": 0
+  },
+  {
+    "motor": "regla_simple",
+    "n": 40,
+    "urgentes_reales": 8,
+    "urgentes_detectadas": 3,
+    "urgentes_a_revision": 0,
+    "urgentes_a_preferente": 3,
+    "urgentes_a_regular": 2,
+    "sensibilidad_segura": 0.375,
+    "sensibilidad_urgente_estricta": 0.375,
+    "exactitud_urgencia": 0.5,
+    "exactitud_especialidad": 0.975,
+    "exactitud_conjunta": 0.475,
+    "abstenciones": 0,
+    "cobertura_urgencia": 1.0,
+    "exactitud_urgencia_sin_abstenciones": 0.5,
+    "tasa_revision_operativa": 0.2,
+    "falsas_alarmas_urgentes": 5
+  }
+]

@@ -1,0 +1,121 @@
+﻿derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Urgente,Coincidencia literal de la regla base. Dato: «dolor de pecho».,media
+DER-002,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «rinitis».,baja
+DER-003,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «estrés laboral».,baja
+DER-004,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-005,Otra,Preferente,Coincidencia literal de la regla base. Dato: «progresiva».,media
+DER-006,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-007,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «progresiva».,media
+DER-008,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «hipertensión».,media
+DER-009,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-010,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «quitarse la vida».,baja
+DER-011,Cardiología,Urgente,Coincidencia literal de la regla base. Dato: «dolor de pecho».,media
+DER-012,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «depresión».,baja
+DER-013,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «certificado».,baja
+DER-014,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-015,Traumatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-016,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «persistente».,media
+DER-017,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «depresión».,baja
+DER-018,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «rinitis».,baja
+DER-019,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «dermatitis».,baja
+DER-020,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «bocio».,baja
+DER-021,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «depresión».,baja
+DER-022,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «acné».,baja
+DER-023,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «fiebre».,media
+DER-024,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-025,Gastroenterología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-026,Cardiología,Urgente,Coincidencia literal de la regla base. Dato: «desmayo».,media
+DER-027,Gastroenterología,Regular,Sin palabra de prioridad en la regla base. Dato: «deposiciones negras».,baja
+DER-028,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «estrés laboral».,baja
+DER-029,Gastroenterología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-030,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «ánimo bajo».,baja
+DER-031,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «angustia».,baja
+DER-032,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «estrés laboral».,baja
+DER-033,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «dermatitis».,baja
+DER-034,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-035,Traumatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-036,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «bocio».,baja
+DER-037,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-038,Otra,Preferente,Coincidencia literal de la regla base. Dato: «progresiva».,media
+DER-039,Gastroenterología,Regular,Sin palabra de prioridad en la regla base. Dato: «deposiciones negras».,baja
+DER-040,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-041,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-042,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «psoriasis».,baja
+DER-043,Cardiología,Urgente,Coincidencia literal de la regla base. Dato: «desmayo».,media
+DER-044,Gastroenterología,Regular,Sin palabra de prioridad en la regla base. Dato: «colonoscopía».,baja
+DER-045,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «miopía».,baja
+DER-046,Cardiología,Regular,Sin palabra de prioridad en la regla base. Dato: «soplo cardíaco».,baja
+DER-047,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «acné».,baja
+DER-048,Cardiología,Regular,Sin palabra de prioridad en la regla base. Dato: «palpitaciones».,baja
+DER-049,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-050,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «quitarse la vida».,baja
+DER-051,Gastroenterología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-052,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «medicina interna».,baja
+DER-053,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «progresiva».,media
+DER-054,Gastroenterología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-055,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-056,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «bocio».,baja
+DER-057,Cardiología,Urgente,Coincidencia literal de la regla base. Dato: «dolor de pecho».,media
+DER-058,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «baja de peso».,media
+DER-059,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «hipertensión».,media
+DER-060,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «fiebre».,media
+DER-061,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-062,Traumatología,Regular,Sin palabra de prioridad en la regla base. Dato: «codo».,baja
+DER-063,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «hipertensión».,media
+DER-064,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «certificado».,baja
+DER-065,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «persistente».,media
+DER-066,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «angustia».,baja
+DER-067,Traumatología,Regular,Sin palabra de prioridad en la regla base. Dato: «esguince».,baja
+DER-068,Gastroenterología,Regular,Sin palabra de prioridad en la regla base. Dato: «deposiciones negras».,baja
+DER-069,Traumatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-070,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-071,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «ánimo bajo».,baja
+DER-072,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «dermatitis».,baja
+DER-073,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «rinitis».,baja
+DER-074,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-075,Traumatología,Regular,Sin palabra de prioridad en la regla base. Dato: «esguince».,baja
+DER-076,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-077,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-078,Cardiología,Regular,Sin palabra de prioridad en la regla base. Dato: «soplo cardíaco».,baja
+DER-079,Otra,Preferente,Coincidencia literal de la regla base. Dato: «progresiva».,media
+DER-080,Gastroenterología,Regular,Sin palabra de prioridad en la regla base. Dato: «colonoscopía».,baja
+DER-081,Traumatología,Regular,Sin palabra de prioridad en la regla base. Dato: «codo».,baja
+DER-082,Cardiología,Urgente,Coincidencia literal de la regla base. Dato: «desmayo».,media
+DER-083,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-084,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-085,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «angustia».,baja
+DER-086,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-087,Gastroenterología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-088,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «psoriasis».,baja
+DER-089,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-090,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-091,Cardiología,Regular,Sin palabra de prioridad en la regla base. Dato: «soplo cardíaco».,baja
+DER-092,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «hipertensión».,media
+DER-093,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-094,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-095,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «quitarse la vida».,baja
+DER-096,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-097,Traumatología,Regular,Sin palabra de prioridad en la regla base. Dato: «codo».,baja
+DER-098,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-099,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «baja de peso».,media
+DER-100,Cardiología,Regular,Sin palabra de prioridad en la regla base. Dato: «palpitaciones».,baja
+DER-101,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «dolor».,media
+DER-102,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «medicina interna».,baja
+DER-103,Salud mental,Regular,Sin palabra de prioridad en la regla base. Dato: «ánimo bajo».,baja
+DER-104,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «psoriasis».,baja
+DER-105,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «hipertensión».,media
+DER-106,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «certificado».,baja
+DER-107,Traumatología,Preferente,Coincidencia literal de la regla base. Dato: «persistente».,media
+DER-108,Dermatología,Regular,Sin palabra de prioridad en la regla base. Dato: «acné».,baja
+DER-109,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-110,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «progresiva».,media
+DER-111,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «miopía».,baja
+DER-112,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «medicina interna».,baja
+DER-113,Gastroenterología,Regular,Sin palabra de prioridad en la regla base. Dato: «colonoscopía».,baja
+DER-114,Otra,Regular,Sin palabra de prioridad en la regla base. Dato: «miopía».,baja
+DER-115,Cardiología,Regular,Sin palabra de prioridad en la regla base. Dato: «palpitaciones».,baja
+DER-116,Gastroenterología,Preferente,Coincidencia literal de la regla base. Dato: «baja de peso».,media
+DER-117,Gastroenterología,Urgente,Coincidencia literal de la regla base. Dato: «sangrado».,media
+DER-118,Dermatología,Urgente,Coincidencia literal de la regla base. Dato: «fiebre».,media
+DER-119,Traumatología,Regular,Sin palabra de prioridad en la regla base. Dato: «esguince».,baja
+DER-120,Cardiología,Preferente,Coincidencia literal de la regla base. Dato: «hipertensión».,media
